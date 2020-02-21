@@ -38,7 +38,7 @@ Ingrese desde su navegador a la dirección URL de su sitio, el script automátic
 
 _Siga las instrucciones de instalación y en menos de 5 minutos tendrá su sitio con PHPost._
 
-_Nota: Recuerde eliminar o renombrar la carpeta install, aunque en esta versión no es posible saltar la protección, es preferible no tenerla._
+_Nota: Recuerde eliminar o renombrar la carpeta **install**, aunque en esta versión no es posible saltar la protección, es preferible no tenerla._
 
 ## Paso 5: Disfrutar de PHPost Risus
 Sólo debe iniciar sesión para comenzar a administrar su sitio, recuerde visitar [el foro](https://phpost.net/foro/) si necesita ayuda, modificaciones, temas, etc. Siempre habrá alguien dispuesto a ayudar con sus dudas.
