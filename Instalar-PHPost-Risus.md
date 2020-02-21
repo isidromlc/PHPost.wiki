@@ -4,10 +4,13 @@ En esta guía vamos a ver dos formas de instalar el script en su última versió
 ## Instalación por primera vez.
 Si es la primera vez que va a utilizar nuestro software, debe seguir las siguientes instrucciones para lograr crear un sitio con PHPost.
 
+## Paso 0: Descargar el script.
+Debe descargar el script desde [aquí](https://github.com/isidromlc/PHPost/archive/master.zip).
+
 ## Paso 1: Crear la base de datos
 Antes que nada debe crear la base de datos que será utilizada para su sitio web, la forma de crear una base de datos depende del proveedor donde contrató su servicio de hosting, le recomendamos que si no sabe cómo hacerlo, pida soporte a su proveedor.
 
-Aquí puede ver un video de cómo crear una base de datos con cPanel.
+[Aquí](https://www.youtube.com/watch?v=0NoflLLymwk) puede ver un video de cómo crear una base de datos con cPanel.
 
 ## Paso 2: Subir los archivos a su servidor
 Descomprima el paquete phpost_risus.zip, suba el contenido de esa carpeta al directorio principal de su servidor (public_html, htdocs, www) puede variar dependiendo el proveedor. Debe utilizar un cliente FTP para poder hacer esto.
