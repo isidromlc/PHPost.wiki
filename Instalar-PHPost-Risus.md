@@ -47,3 +47,5 @@ _Dudas o comentarios se aceptan en el [foro](https://phpost.net/foro/)._
 
 ## Instalar en un sitio existente
 Para saber como actualizar su sitio web por favor lea la siguiente guía: [Actualizar PHPost 1.5.x a Risus](https://github.com/isidromlc/PHPost/wiki/Actualizar-PHPost-1.5.x-a-Risus)
+
+_Fuente: https://www.phpost.net/docs/guide/topics/install-phpost-risus.html_
